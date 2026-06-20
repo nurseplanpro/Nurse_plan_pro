@@ -1,0 +1,43 @@
+title: NursePlan Pro
+description: Professional nursing care plan management for nursing education
+url: https://nurseplanpro.com
+baseurl: ""
+logo: /assets/logo.png
+
+# Theme
+remote_theme: null
+theme: minimal
+
+# Jekyll settings
+markdown: kramdown
+kramdown:
+  syntax_highlighter: rouge
+
+# Plugins
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+# Exclude from processing
+exclude:
+  - .git
+  - .gitignore
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
+  - backend
+  - frontend
+  - database
+  - setup.sh
+
+# Social
+author:
+  name: NursePlan Pro
+  email: support@nurseplanpro.com
+
+# SEO
+twitter:
+  username: nurseplanpro
+github:
+  username: nurseplanpro
